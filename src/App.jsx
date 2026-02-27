@@ -4,6 +4,7 @@ import gsap from 'gsap';
 gsap.registerPlugin(ScrollTrigger, SplitText);
 import Navbar from './components/Navbar';
 import Hero from './components/Hero.jsx';
+import Cocktails from './components/Cocktails.jsx';
 
 
 const App = () => {
@@ -11,6 +12,7 @@ const App = () => {
     <main>
       <Navbar />
       <Hero />
+      <Cocktails />
     </main>
   )
 }

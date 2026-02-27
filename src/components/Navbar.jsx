@@ -21,7 +21,7 @@ const Navbar = () => {
     <div>
       <nav>
         <div>
-            <a href="#home" className='flex items-center gap-2'>
+            <a href="#home" className='flex item-center gap-2'>
             <img src="/images/logo.png" alt="" />
             <p>Velvet Pour</p>
             </a>
